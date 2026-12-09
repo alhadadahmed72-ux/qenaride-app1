@@ -1,0 +1,11 @@
+{
+    "name": "QenaRide • مشاوير قنا الذكية",
+    "short_name": "QenaRide",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0D47A1",
+    "theme_color": "#0D47A1",
+    "description": "تطبيق المشاوير الذكي لمحافظة قنا",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
