@@ -1,0 +1,15 @@
+image: ghcr.io/cirruslabs/flutter:stable
+
+stages:
+  - build
+
+build_apk:
+  stage: build
+  script:
+    - flutter create --platforms=android --org com.qenaride --project-name qenaride .
+    - flutter pub get
+    - flutter build apk --release
+  artifacts:
+    paths:
+      - build/app/outputs/flutter-apk/app-release.apk
+    expire_in: 30 days
